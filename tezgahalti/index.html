@@ -31,9 +31,17 @@ li { margin-bottom: 14px; }
 .shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
 .shots img { width: 100%; height: auto; border: 4px solid var(--ink); border-radius: 16px; }
 .link { overflow-wrap: anywhere; font-size: 15px; }
+.game { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: center; }
+.game + .game { margin-top: 24px; padding-top: 24px; border-top: 4px dashed var(--ink); }
+.game .art { display: block; width: 100%; height: auto; border: 4px solid var(--ink); border-radius: 16px; }
+.name { display: flex; gap: 12px; align-items: center; margin-bottom: 10px; }
+.name img { width: 56px; height: 56px; border-radius: 14px; }
+.name h3 { margin: 0; font-size: 22px; line-height: 1.2; }
+.note { margin: 10px 0 0; font-size: 15px; }
 footer { margin-top: 20px; text-align: center; color: #fff; font-size: 16px; }
 footer a { color: #fff; }
 a { color: var(--deep); }
+@media (max-width: 520px) { .game { grid-template-columns: 1fr; gap: 16px; } }
 @media (max-width: 680px) { .join { grid-template-columns: 1fr; } .card { padding: 20px; } }
 </style>
 </head>
@@ -68,6 +76,26 @@ a { color: var(--deep); }
 <img src="ekran1.jpg" alt="Alçıdan figür çıkarma" loading="lazy">
 <img src="ekran2.jpg" alt="Dükkanda müşteriye satış" loading="lazy">
 <img src="ekran5.jpg" alt="Baskında figürleri saklama" loading="lazy">
+</div>
+</section>
+<section class="card">
+<h2>Diğer oyunlarımıza da bakın</h2>
+<div class="game">
+<img class="art" src="diger-cross.jpg" width="900" height="439" alt="VocabCross tanıtım görseli" loading="lazy">
+<div>
+<div class="name"><img src="diger-cross-ikon.png" alt=""><h3>VocabCross</h3></div>
+<p>Bulmaca çözerek İngilizce kelime öğren. A1'den C2'ye, kısa ipuçlarıyla.</p>
+<a class="btn play" href="https://play.google.com/store/apps/details?id=com.dailyenglishcrossword.game">Google Play'den indir</a>
+</div>
+</div>
+<div class="game">
+<img class="art" src="diger-mines.jpg" width="900" height="439" alt="VocabMines tanıtım görseli" loading="lazy">
+<div>
+<div class="name"><img src="diger-mines-ikon.png" alt=""><h3>VocabMines</h3></div>
+<p>Mayın tarlası mantığıyla İngilizce kelime öğren. Gizli harfleri bul.</p>
+<a class="btn" href="https://play.google.com/apps/testing/com.zangord.vocabmines">Teste katıl ve indir</a>
+<p class="note">Bu oyun da test aşamasında. Önce yukarıdaki test grubuna katıl.</p>
+</div>
 </div>
 </section>
 <footer>Zangord · <a href="mailto:zangord.support@gmail.com">zangord.support@gmail.com</a> · <a href="gizlilik.html">Gizlilik</a></footer>
