@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tezgah Altı: test ekibine katıl</title>
+<meta name="description" content="Alçıyı kır, figürü bul, dükkanında sat. Tezgah Altı'nı çıkmadan önce ilk sen oyna.">
+<meta property="og:title" content="Tezgah Altı: test ekibine katıl">
+<meta property="og:description" content="Alçıyı kır, figürü bul, dükkanında sat. Çıkmadan önce ilk sen oyna.">
+<meta property="og:image" content="https://zangord.github.io/tezgahalti/kapak.jpg">
+<meta property="og:url" content="https://zangord.github.io/tezgahalti/">
+<link rel="icon" href="ikon.png">
+<style>
+:root { --ink: #3a2a2e; --cream: #fbf1de; --teal: #2a9d8f; --deep: #17685f; --gold: #f4b942; --red: #c23a31; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--teal); color: var(--ink); font: 18px/1.55 ui-rounded, "Nunito", "Trebuchet MS", system-ui, sans-serif; }
+main { max-width: 940px; margin: 0 auto; padding: 24px 16px 40px; }
+.cover { display: block; width: 100%; height: auto; border: 5px solid var(--ink); border-radius: 24px; }
+.card { background: var(--cream); border: 5px solid var(--ink); border-radius: 24px; padding: 28px; margin-top: 20px; }
+h1 { margin: 0 0 8px; font-size: clamp(30px, 6vw, 46px); line-height: 1.1; }
+h2 { margin: 0 0 12px; font-size: 24px; }
+p { margin: 0 0 12px; }
+.join { display: grid; grid-template-columns: 1fr 260px; gap: 32px; align-items: center; }
+ol { margin: 0; padding-left: 24px; }
+li { margin-bottom: 14px; }
+.qr { text-align: center; }
+.qr img { width: 100%; max-width: 260px; image-rendering: pixelated; background: #fff; border: 5px solid var(--ink); border-radius: 18px; padding: 8px; }
+.btn { display: inline-block; margin-top: 6px; padding: 12px 20px; border: 4px solid var(--ink); border-radius: 16px; background: var(--gold); color: var(--ink); font-weight: 800; text-decoration: none; }
+.btn.play { background: var(--deep); color: #fff; }
+.btn:focus-visible, a:focus-visible { outline: 4px solid var(--red); outline-offset: 3px; }
+.shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.shots img { width: 100%; height: auto; border: 4px solid var(--ink); border-radius: 16px; }
+.link { overflow-wrap: anywhere; font-size: 15px; }
+footer { margin-top: 20px; text-align: center; color: #fff; font-size: 16px; }
+footer a { color: #fff; }
+a { color: var(--deep); }
+@media (max-width: 680px) { .join { grid-template-columns: 1fr; } .card { padding: 20px; } }
+</style>
+</head>
+<body>
+<main>
+<img class="cover" src="kapak.jpg" width="1024" height="500" alt="Tezgah Altı: Kaz, sat, yakalanma!">
+<section class="card">
+<h1>Tezgah Altı'nı ilk sen oyna</h1>
+<p>Dedenin figür dükkanı artık senin. Alçıyı kır, figürü bul, müşterine sat. Para yetmezse arka odada bir yazıcı var. Kapıda da zabıta.</p>
+<p>Oyunu Google Play'e çıkarmadan önce <strong>14 gün</strong> test edecek Android kullanıcıları arıyoruz. Ücretsiz, reklamsız.</p>
+</section>
+<section class="card join">
+<div>
+<h2>Nasıl katılırım?</h2>
+<ol>
+<li><strong>Gmail adresini gönder.</strong> Telefonundaki Play Store hesabın olsun, seni listeye ekleyelim.<br>
+<a class="btn" href="mailto:zangord.support@gmail.com?subject=Tezgah%20Alt%C4%B1%20testi&amp;body=Merhaba%2C%20teste%20kat%C4%B1lmak%20istiyorum.%20Play%20Store%20Gmail%20adresim%3A%20">Gmail adresimi gönder</a></li>
+<li><strong>Teste katıl.</strong> Eklendiğini haber verince QR'ı okut ya da düğmeye bas, "Test kullanıcısı ol" de.<br>
+<a class="btn play" href="https://play.google.com/apps/testing/com.zangord.tezgahalti">Teste katıl</a></li>
+<li><strong>Oyunu Play Store'dan kur</strong> ve 14 gün boyunca testten ayrılma. Takıldığın yeri bize yaz.</li>
+</ol>
+</div>
+<div class="qr">
+<img src="qr.png" alt="Test katılım bağlantısının QR kodu">
+<p class="link"><a href="https://play.google.com/apps/testing/com.zangord.tezgahalti">play.google.com/apps/testing/com.zangord.tezgahalti</a></p>
+</div>
+</section>
+<section class="card">
+<h2>Oyundan kareler</h2>
+<div class="shots">
+<img src="ekran1.jpg" alt="Alçıdan figür çıkarma" loading="lazy">
+<img src="ekran2.jpg" alt="Dükkanda müşteriye satış" loading="lazy">
+<img src="ekran5.jpg" alt="Baskında figürleri saklama" loading="lazy">
+</div>
+</section>
+<footer>Zangord · <a href="mailto:zangord.support@gmail.com">zangord.support@gmail.com</a> · <a href="gizlilik.html">Gizlilik</a></footer>
+</main>
+</body>
+</html>
