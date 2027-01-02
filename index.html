@@ -37,7 +37,7 @@ a:focus-visible,button:focus-visible,.shots:focus-visible{outline:4px solid var(
 </style>
 <div class="top">
 <h1>Zangord uygulamaları</h1>
-<p>Üç oyun, bir dosya uygulaması. Hepsi Android için.</p>
+<p>Üç oyun, bir dosya uygulaması. Hepsi Android için, Dosyo Windows’ta da var.</p>
 <nav class="shelf" aria-label="Uygulamalar"><a href="#mines"><img src="gorsel/mines-ikon.png" alt="" width="192" height="192"><b>VocabMines</b><small>Yeni çıktı</small></a><a href="#cross"><img src="gorsel/cross-ikon.png" alt="" width="192" height="192"><b>VocabCross</b><small>Google Play’de</small></a><a href="#tezgah"><img src="gorsel/tezgah-ikon.png" alt="" width="192" height="192"><b>Tezgah Altı</b><small>Kapalı test</small></a><a href="#dosyo"><img src="gorsel/dosyo-ikon.png" alt="" width="192" height="192"><b>Dosyo</b><small>Kapalı test</small></a></nav>
 <div class="wood"></div>
 </div>
@@ -56,6 +56,7 @@ main{max-width:940px;margin:0 auto;padding:24px 16px 32px;display:grid;grid-temp
 .get,.steps li,.share{display:flex;gap:20px;align-items:center;justify-content:space-between}
 .get p,.steps p{margin-bottom:12px}
 .steps{list-style:none;margin:0;padding:0}.steps li+li{margin-top:18px;padding-top:18px;border-top:4px dashed var(--ink)}
+.pc{margin-top:18px;padding-top:18px;border-top:4px dashed var(--ink)}
 .qr{flex:none;width:170px;padding:6px;border:4px solid var(--ink);border-radius:18px;background:#fff;color:var(--ink);font:900 15px Nunito,sans-serif;cursor:pointer}
 .qr img{display:block;width:100%;height:auto;image-rendering:pixelated}.qr span{display:block;padding:2px 0 4px}
 footer{text-align:center;padding:0 16px 32px;font-weight:700}footer a{color:var(--ink);overflow-wrap:anywhere}
@@ -79,14 +80,17 @@ footer{text-align:center;padding:0 16px 32px;font-weight:700}footer a{color:var(
 <p>Dedenin figür dükkanı artık senin. Alçıyı kır, figürü bul, müşterine sat. Para yetmezse arka odada bir yazıcı var. Kapıda da zabıta.</p>
 <div class="shots" tabindex="0" role="group" aria-label="Tezgah Altı görselleri"><img src="gorsel/tezgah-1.jpg" alt="Tezgah Altı: Alçıdan figür çıkarma" loading="lazy"><img src="gorsel/tezgah-2.jpg" alt="Tezgah Altı: Müşteriye satış" loading="lazy"><img src="gorsel/tezgah-3.jpg" alt="Tezgah Altı: Baskında figürleri saklama" loading="lazy"></div>
 <ol class="steps"><li><div><h3>1. Gruba katıl</h3><p>Play Store’da kullandığın hesapla “Gruba katıl” de. Grubun adı zangord testers.</p><a class="btn" href="https://groups.google.com/g/zangord-testers">Gruba katıl</a></div><button class="qr" data-qr="grup" data-t="Tezgah Altı: 1. Gruba katıl" data-h="Önce bu gruba katıl, sonra 2. kodu okut"><img src="gorsel/qr-grup.png" alt="Tezgah Altı: 1. Gruba katıl QR kodu" width="200" height="200"><span>Büyüt</span></button></li>
-<li><div><h3>2. Teste katıl ve indir</h3><p>“Test kullanıcısı ol” de, sonra Play Store’dan kur. Açılmazsa birkaç dakika bekleyip yeniden dene.</p><a class="btn play" href="https://play.google.com/apps/testing/com.zangord.tezgahalti">Teste katıl</a></div><button class="qr" data-qr="tezgah" data-t="Tezgah Altı: 2. Teste katıl" data-h="Gruba katıldıktan sonra okut"><img src="gorsel/qr-tezgah.png" alt="Tezgah Altı: 2. Teste katıl QR kodu" width="200" height="200"><span>Büyüt</span></button></li></ol>
+<li><div><h3>2. Teste katıl</h3><p>Gruba katıldığın hesapla “Test kullanıcısı ol” de. Açılmazsa bir süre bekleyip yeniden dene, bazen birkaç saat sürer.</p><a class="btn play" href="https://play.google.com/apps/testing/com.zangord.tezgahalti">Teste katıl</a></div><button class="qr" data-qr="tezgah" data-t="Tezgah Altı: 2. Teste katıl" data-h="Gruba katıldıktan sonra okut"><img src="gorsel/qr-tezgah.png" alt="Tezgah Altı: 2. Teste katıl QR kodu" width="200" height="200"><span>Büyüt</span></button></li>
+<li><div><h3>3. İndir</h3><p>Testçi olduktan sonra Play Store’dan kur. “Bulunamadı” derse Play Store’da gruba katıldığın hesabı seç.</p><a class="btn play" href="https://play.google.com/store/apps/details?id=com.zangord.tezgahalti">Google Play’den indir</a></div></li></ol>
 </section>
 <section class="card" id="dosyo">
 <header><img src="gorsel/dosyo-ikon.png" alt="" width="72" height="72"><div><h2>Dosyo</h2><p>Tek uygulamada tüm dosyalar</p></div><span class="chip test">Kapalı test</span></header>
 <p>PDF, Word, Excel, sunum ve e-kitapları tek uygulamada aç. Reklamsız.</p>
 <div class="shots one" tabindex="0" role="group" aria-label="Dosyo görselleri"><img src="gorsel/dosyo-1.jpg" alt="Dosyo: Dosyo tanıtım görseli" loading="lazy"></div>
 <ol class="steps"><li><div><h3>1. Gruba katıl</h3><p>Play Store’da kullandığın hesapla “Gruba katıl” de. Grubun adı zangord testers.</p><a class="btn" href="https://groups.google.com/g/zangord-testers">Gruba katıl</a></div><button class="qr" data-qr="grup" data-t="Dosyo: 1. Gruba katıl" data-h="Önce bu gruba katıl, sonra 2. kodu okut"><img src="gorsel/qr-grup.png" alt="Dosyo: 1. Gruba katıl QR kodu" width="200" height="200"><span>Büyüt</span></button></li>
-<li><div><h3>2. Teste katıl ve indir</h3><p>“Test kullanıcısı ol” de, sonra Play Store’dan kur. Açılmazsa birkaç dakika bekleyip yeniden dene.</p><a class="btn play" href="https://play.google.com/apps/testing/com.zangord.dosyo">Teste katıl</a></div><button class="qr" data-qr="dosyo" data-t="Dosyo: 2. Teste katıl" data-h="Gruba katıldıktan sonra okut"><img src="gorsel/qr-dosyo.png" alt="Dosyo: 2. Teste katıl QR kodu" width="200" height="200"><span>Büyüt</span></button></li></ol>
+<li><div><h3>2. Teste katıl</h3><p>Gruba katıldığın hesapla “Test kullanıcısı ol” de. Açılmazsa bir süre bekleyip yeniden dene, bazen birkaç saat sürer.</p><a class="btn play" href="https://play.google.com/apps/testing/com.zangord.dosyo">Teste katıl</a></div><button class="qr" data-qr="dosyo" data-t="Dosyo: 2. Teste katıl" data-h="Gruba katıldıktan sonra okut"><img src="gorsel/qr-dosyo.png" alt="Dosyo: 2. Teste katıl QR kodu" width="200" height="200"><span>Büyüt</span></button></li>
+<li><div><h3>3. İndir</h3><p>Testçi olduktan sonra Play Store’dan kur. “Bulunamadı” derse Play Store’da gruba katıldığın hesabı seç.</p><a class="btn play" href="https://play.google.com/store/apps/details?id=com.zangord.dosyo">Google Play’den indir</a></div></li></ol>
+<div class="get pc"><div><h3>Windows’ta da var</h3><p>Bilgisayarında herkes kullanabilir, gruba katılman gerekmez. Açılan sayfada adı “setup.exe” ile biten dosyayı indir.</p><a class="btn" href="https://github.com/Zangord/dosyo-windows/releases/latest">Windows için indir</a></div></div>
 </section>
 <section class="card share"><div><h2>Hepsi tek kodda</h2><p>Bu sayfayı açar. Dört uygulama da burada.</p></div><button class="qr" data-qr="sayfa" data-t="Tüm uygulamalar" data-h="Kamerayla okut, bu sayfa açılır"><img src="gorsel/qr-sayfa.png" alt="Tüm uygulamalar QR kodu" width="200" height="200"><span>Büyüt</span></button></section>
 </main>
